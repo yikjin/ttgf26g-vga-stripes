@@ -7,14 +7,18 @@ You can also include images in this folder and reference them in the markdown. E
 512 kb in size, and the combined size of all images must be less than 1 MB.
 -->
 
+This project was designed during the "Make Your Own Chip at NUS" workshop on
+Thursday, 10 December 2026.
+
 ## How it works
 
-Explain how your project works
+Adapted from
+[Tiny Tapeout VGA Playground's Stripes example](https://vga-playground.com/?preset=stripes).
 
 ## How to test
 
-Explain how to use your project
+Tests are forced to pass in 'test/test.py' with `cocotb.pass_test()`.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Outputs VGA (640 by 480 pixels).
